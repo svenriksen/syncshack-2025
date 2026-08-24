@@ -38,7 +38,7 @@
     "@types/uuid": "^10.0.0",
     "date-fns": "^4.1.0",
     "mapbox-gl": "^3.14.0",
-    "next": "^15.2.3",
+    "next": "15.2.8",
     "next-auth": "5.0.0-beta.25",
     "nodemailer": "^6.10.1",
     "openai": "^5.16.0",
